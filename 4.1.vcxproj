@@ -124,6 +124,20 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="4.1.cpp" />
+    <ClCompile Include="Cube.cpp" />
+    <ClCompile Include="Parallelepiped.cpp" />
+    <ClCompile Include="Pyramid.cpp" />
+    <ClCompile Include="Shape.cpp" />
+    <ClCompile Include="Sphere.cpp" />
+    <ClCompile Include="Tetrahedron.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Cube.h" />
+    <ClInclude Include="Parallelepiped.h" />
+    <ClInclude Include="Pyramid.h" />
+    <ClInclude Include="Shape.h" />
+    <ClInclude Include="Sphere.h" />
+    <ClInclude Include="Tetrahedron.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
